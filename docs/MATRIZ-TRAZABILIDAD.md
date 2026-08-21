@@ -32,7 +32,7 @@ Esta tabla debe ampliarse cuando cada especificación se refine. Los criterios, 
 | Necesidad | Requisito | Criterio | Tarea | Prueba | Evidencia | Riesgo/decisión | Estado |
 |---|---|---|---|---|---|---|---|
 | NEC-001 | VIS-01 a VIS-08 | Pendiente | Pendiente | Pendiente | Pendiente | DEC-001, DEC-005, DEC-006 | En revisión |
-| NEC-004 | CON-01 a CON-34 | Pendiente | Pendiente | Pendiente | Pendiente | DEC-005, DEC-008, RISK-001, RISK-002 | En revisión |
+| NEC-004 | CON-01 a CON-61 | Pendiente | Pendiente | Pendiente | Pendiente | DEC-005, DEC-008, DEC-009, RISK-001, RISK-002, RISK-006, RISK-011 | En revisión |
 | NEC-002 | IA-01 a IA-12 | Pendiente | Pendiente | Pendiente | Pendiente | DEC-008, RISK-005 | En revisión |
 | NEC-003 | ROL-01 a ROL-09 | Pendiente | Pendiente | Pendiente | Pendiente | DEC-007, RISK-004 | En revisión |
 | NEC-005 | UX-01 a UX-24 | Pendiente | Pendiente | Pendiente | Pendiente | DEC-004, DEC-009, DEC-010, DEC-012, RISK-006, RISK-007 | En revisión |
