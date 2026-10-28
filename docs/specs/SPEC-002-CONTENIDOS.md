@@ -78,6 +78,33 @@ El detalle progresivo y las muestras de cada familia se registran en [el inventa
 - **CON-32:** Toda sustitución debe relacionar las versiones, conservar fecha y responsable, y diferenciar claramente el cartel histórico del vigente.
 - **CON-33:** Una imagen de un cartel debe incluir una alternativa textual o documental equivalente cuando contenga información necesaria para comprender su alcance y secuencia.
 - **CON-34:** El equipo de Matemáticas del Departamento de Primero y Segundo Ciclos será responsable de actualizar y verificar la vigencia de los carteles.
+- **CON-35:** Los recursos para docentes podrán ser propios o externos recomendados y deberán identificar claramente su procedencia.
+- **CON-36:** Los recursos para docentes podrán usar PDF, Word, hojas de cálculo, imágenes, videos, presentaciones, actividades interactivas y enlaces, sujetos a controles de formato, seguridad, accesibilidad y licencia.
+- **CON-37:** Cada recurso para docentes debe clasificarse por ciclo, año escolar, una o varias áreas matemáticas y tipo de recurso.
+- **CON-38:** Los recursos deben ofrecer visualización y descarga cuando el formato, la licencia y la plataforma de origen lo permitan.
+- **CON-39:** Solo el equipo de Matemáticas del Departamento de Primero y Segundo Ciclos podrá aprobar que un recurso externo se publique como recomendado.
+- **CON-40:** Los recursos externos deben identificar autoría, institución de origen, URL, condiciones de uso, fecha de aprobación y última comprobación del enlace.
+- **CON-41:** El equipo responsable debe revisar periódicamente disponibilidad, vigencia, accesibilidad y pertinencia de los recursos y enlaces recomendados.
+- **CON-42:** Una actividad interactiva externa debe evaluarse antes de su recomendación por seguridad, privacidad, accesibilidad, compatibilidad móvil, disponibilidad y requisitos de registro.
+- **CON-43:** Un recurso externo retirado, alterado sustancialmente o inaccesible debe suspenderse, corregirse o retirarse del catálogo según el flujo editorial aprobado.
+- **CON-44:** Los recursos para estudiantes podrán ser propios o externos recomendados y admitirán los mismos formatos autorizados para recursos docentes.
+- **CON-45:** Cada recurso para estudiantes debe clasificarse por ciclo, año escolar, una o varias áreas matemáticas, tipo de recurso, nivel de dificultad y una o varias habilidades.
+- **CON-46:** La dificultad debe utilizar un vocabulario comprensible, controlado y no estigmatizante, independiente del ciclo o año escolar.
+- **CON-47:** El equipo de Matemáticas del Departamento de Primero y Segundo Ciclos aprobará y mantendrá los recursos para estudiantes.
+- **CON-48:** Una actividad externa que exija registro debe evaluarse y aprobarse específicamente por edad mínima, consentimiento, datos recopilados, privacidad, publicidad, seguimiento, seguridad, accesibilidad y alternativa sin cuenta.
+- **CON-49:** La ficha debe advertir antes de abrir un servicio externo si exige registro, recopila datos o requiere supervisión o autorización adulta o institucional.
+- **CON-50:** El portal no creará ni administrará cuentas estudiantiles externas ni exigirá datos personales para consultar su contenido público en la primera versión.
+- **CON-51:** Los cambios sustanciales en las condiciones, finalidad o recopilación de datos de un recurso externo obligan a una nueva evaluación antes de mantener su recomendación.
+- **CON-52:** Los recursos para estudiantes deben ofrecer visualización y descarga cuando el formato, la licencia, la accesibilidad y la plataforma de origen lo permitan.
+- **CON-53:** Los videos de webinars y talleres se alojarán en YouTube y podrán incluir materiales descargables asociados.
+- **CON-54:** Cada actividad debe clasificarse por ciclo, año escolar, una o varias áreas matemáticas y tipo, y registrar fecha, personas expositoras e institución organizadora.
+- **CON-55:** El portal debe diferenciar eventos próximos, actividades realizadas con grabación, actividades realizadas sin grabación, eventos cancelados y contenido archivado.
+- **CON-56:** Los eventos próximos deben comunicar fecha, hora, zona horaria, modalidad, acceso y cualquier instrucción necesaria.
+- **CON-57:** Los videos pregrabados con audio sincronizado deben contar con subtítulos revisados conforme a WCAG 2.2; los subtítulos automáticos sin revisión no son evidencia suficiente.
+- **CON-58:** La transcripción no será universalmente obligatoria, pero deberá proporcionarse cuando sea necesaria para una alternativa equivalente o cuando lo exija la política editorial aprobada.
+- **CON-59:** Cada grabación debe evaluarse para determinar si requiere descripción de audio u otra alternativa para información visual relevante.
+- **CON-60:** Los materiales asociados deben identificar formato, tamaño, licencia y condición de accesibilidad, y cumplir las reglas de visualización y descarga aplicables.
+- **CON-61:** El equipo de Matemáticas del Departamento de Primero y Segundo Ciclos aprobará, actualizará y revisará los eventos, grabaciones, materiales y enlaces.
 
 ## Criterios de aceptación
 
@@ -86,6 +113,9 @@ El detalle progresivo y las muestras de cada familia se registran en [el inventa
 - Una muestra de planeamientos demuestra clasificación combinada, diferenciación entre archivo y enlace, visualización cuando sea viable y descarga autorizada.
 - Una colección anual representativa demuestra clasificación por año, ciclo, área y mes, diferenciación entre vigentes e históricos, y acceso visual o descargable según el formato.
 - Una muestra de carteles demuestra clasificación por ciclo, año escolar y área, vigencia hasta sustitución, relación entre versiones y alternativa accesible para contenido visual.
+- Una muestra de recursos para docentes demuestra diferenciación entre propios y externos, clasificación completa, aprobación de recomendados, acceso según licencia y control de enlaces.
+- Una muestra de recursos para estudiantes demuestra clasificación por dificultad y habilidad, lenguaje adecuado, advertencias de servicios externos y evaluación reforzada de cualquier actividad con registro.
+- Una muestra de webinar o taller demuestra estados de evento, clasificación, datos de exposición y organización, reproducción accesible en YouTube, subtítulos revisados y materiales asociados.
 - Cada familia cuenta con definición, campos obligatorios y ejemplo validado.
 - Es posible clasificar un recurso sin categorías ambiguas o redundantes.
 - Se puede identificar procedencia, vigencia y responsable de cada contenido publicado.

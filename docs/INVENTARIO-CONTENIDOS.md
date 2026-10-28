@@ -14,9 +14,9 @@ Este documento registra las familias y muestras reales necesarias para cerrar el
 | CNT-002 | Modelajes y ejemplos de planeamiento didáctico | Volumen todavía desconocido | PDF, Word, enlaces y otros formatos autorizados | Definición inicial completada; falta muestra y volumen |
 | CNT-003 | Distribuciones de habilidades por mes | Una colección por año escolar; cantidad exacta por definir | PDF, Word, hoja de cálculo y otros formatos autorizados | Definición inicial completada; falta muestra y volumen |
 | CNT-004 | Carteles de alcance y secuencia | Cantidad exacta por definir | PDF, Word, imagen y hoja de cálculo | Definición inicial completada; falta muestra y volumen |
-| CNT-005 | Recursos para docentes | Por definir | Por definir | Pendiente |
-| CNT-006 | Recursos para estudiantes | Por definir | Por definir | Pendiente |
-| CNT-007 | Webinars y talleres | Por definir | YouTube u otro servicio externo | Pendiente |
+| CNT-005 | Recursos para docentes | Cantidad exacta por definir | PDF, Word, hojas de cálculo, imágenes, videos, presentaciones, actividades interactivas y enlaces | Definición inicial completada; falta muestra y volumen |
+| CNT-006 | Recursos para estudiantes | Cantidad exacta por definir | PDF, Word, hojas de cálculo, imágenes, videos, presentaciones, actividades interactivas y enlaces | Definición inicial completada; falta muestra y volumen |
+| CNT-007 | Webinars y talleres | Cantidad exacta por definir | YouTube y materiales descargables asociados | Definición inicial completada; falta muestra y volumen |
 | CNT-008 | Comunicados y documentos oficiales | Por definir | Por definir | Pendiente |
 | CNT-009 | Enlaces de interés | Por definir | Enlace externo | Pendiente |
 
@@ -206,6 +206,191 @@ Este documento registra las familias y muestras reales necesarias para cerrar el
 - Criterio para permitir varias versiones vigentes cuando cubran ámbitos diferentes.
 - Política de conservación de históricos y recursos retirados.
 - Formato preferente para visualización y descarga cuando un mismo cartel exista en varias representaciones.
+
+## CNT-005: Recursos para docentes
+
+### Definición confirmada
+
+- Incluirá recursos propios y recursos externos recomendados.
+- Se admitirán PDF, documentos de Word, hojas de cálculo, imágenes, videos, presentaciones, actividades interactivas y enlaces.
+- Los recursos se clasificarán por ciclo, año escolar, una o varias áreas matemáticas y tipo de recurso.
+- Deberán visualizarse y descargarse cuando el formato, la licencia y la plataforma de origen lo permitan.
+- El equipo de Matemáticas del Departamento de Primero y Segundo Ciclos aprobará los recursos externos antes de identificarlos como recomendados.
+- El mismo equipo será responsable de mantener los recursos y revisar periódicamente los enlaces.
+
+### Metadatos requeridos
+
+- Título.
+- Resumen y propósito didáctico.
+- Procedencia: propio o externo recomendado.
+- Tipo de recurso.
+- Ciclo.
+- Año escolar.
+- Una o varias áreas matemáticas.
+- Formato o tipo de destino.
+- Archivo o URL.
+- Autoría e institución de origen.
+- Licencia o condiciones de uso.
+- Fecha de publicación y última revisión.
+- Estado de vigencia.
+- Fecha de última comprobación del enlace, cuando corresponda.
+- Responsable de aprobación y mantenimiento.
+- Tamaño y condición de accesibilidad cuando sea archivo.
+- Disponibilidad de subtítulos, transcripción u otra alternativa cuando sea audiovisual.
+
+### Reglas editoriales
+
+- Los recursos propios y externos recomendados deben distinguirse claramente en la ficha y en los resultados.
+- Ningún recurso externo podrá mostrarse como recomendado sin aprobación del equipo responsable.
+- La recomendación no debe presentarse como autoría institucional cuando el recurso pertenezca a terceros.
+- Ciclo, año escolar, área matemática y tipo de recurso serán campos obligatorios.
+- Un recurso podrá asociarse con varias áreas o tipos solamente cuando su contenido lo justifique, sin duplicar su ficha.
+- La visualización integrada no sustituye la descarga o el enlace directo cuando estos estén autorizados.
+- Los archivos descargables deben cumplir controles de accesibilidad, seguridad, formato y tamaño.
+- Los videos seguirán las reglas de alojamiento externo, carga bajo demanda, subtítulos, transcripción y privacidad definidas en las especificaciones.
+- Las actividades interactivas externas deben evaluarse por accesibilidad, seguridad, privacidad, compatibilidad móvil, disponibilidad y uso sin registro antes de recomendarse.
+- Los enlaces se revisarán periódicamente; si dejan de funcionar o cambian de propósito, el recurso debe corregirse, suspenderse o retirarse.
+- La licencia y las condiciones de reutilización o descarga deben mostrarse cuando sean conocidas y relevantes.
+
+### Decisiones todavía pendientes
+
+- Cantidad aproximada y muestra real de cada tipo de recurso.
+- Vocabulario controlado definitivo para tipos de recurso.
+- Definición institucional exacta de «año escolar» para esta familia.
+- Frecuencia de revisión de enlaces y vigencia de recomendaciones.
+- Criterios formales de curaduría y formulario de aprobación de recursos externos.
+- Plataformas externas permitidas para videos y actividades interactivas.
+- Comportamiento cuando un recurso exige registro, recopila datos o utiliza cookies de terceros.
+- Formatos y tamaños máximos de archivos.
+
+## CNT-006: Recursos para estudiantes
+
+### Definición confirmada
+
+- Incluirá recursos propios y recursos externos recomendados.
+- Se permitirán los mismos formatos definidos para docentes: PDF, Word, hojas de cálculo, imágenes, videos, presentaciones, actividades interactivas y enlaces.
+- Los recursos se clasificarán por ciclo, año escolar, una o varias áreas matemáticas y tipo de recurso.
+- También se identificarán por nivel de dificultad y una o varias habilidades relacionadas.
+- Podrán enlazar actividades externas que soliciten registro, únicamente después de una evaluación y aprobación específica.
+- Deberán visualizarse y descargarse cuando el formato, la licencia y la plataforma de origen lo permitan.
+- El equipo de Matemáticas del Departamento de Primero y Segundo Ciclos aprobará y mantendrá estos recursos.
+
+### Metadatos requeridos
+
+- Título.
+- Descripción en lenguaje comprensible para estudiantes.
+- Procedencia: propio o externo recomendado.
+- Tipo de recurso.
+- Ciclo.
+- Año escolar.
+- Una o varias áreas matemáticas.
+- Nivel de dificultad.
+- Una o varias habilidades relacionadas.
+- Formato o tipo de destino.
+- Archivo o URL.
+- Autoría e institución de origen.
+- Licencia o condiciones de uso.
+- Requisito de registro: no requerido, opcional u obligatorio.
+- Datos solicitados por el servicio externo, cuando requiera registro.
+- Condiciones de edad, consentimiento y supervisión, cuando correspondan.
+- Fecha de publicación, aprobación y última revisión.
+- Estado de vigencia y fecha de última comprobación del enlace.
+- Responsable de mantenimiento.
+- Tamaño y condición de accesibilidad cuando sea archivo.
+- Disponibilidad de subtítulos, transcripción u otra alternativa cuando sea audiovisual.
+
+### Reglas editoriales
+
+- Los recursos propios y externos recomendados deben distinguirse claramente.
+- Ciclo, año escolar, área matemática, tipo, dificultad y habilidad serán campos obligatorios, con vocabularios controlados aprobados.
+- La dificultad debe expresarse con términos comprensibles y no estigmatizantes; no debe confundirse con el ciclo o año escolar.
+- Un recurso podrá cubrir varias habilidades o áreas sin duplicar su ficha.
+- El equipo responsable debe aprobar explícitamente todo recurso externo antes de publicarlo como recomendado.
+- Un recurso externo que solicite registro debe evaluarse antes de publicarse por finalidad, datos recopilados, edad mínima, consentimiento requerido, privacidad, publicidad, seguimiento, seguridad, accesibilidad y posibilidad de uso sin cuenta.
+- La ficha debe advertir claramente antes de abrir el enlace cuando una actividad exija registro o envíe a un servicio externo.
+- El portal no creará ni administrará cuentas estudiantiles en servicios externos durante la primera versión.
+- No se solicitará al estudiantado registrar datos personales desde el portal para acceder a contenido público.
+- Cuando la normativa o las condiciones del servicio requieran autorización de una persona adulta o de la institución, el recurso no se presentará para uso autónomo del estudiante.
+- La visualización y descarga estarán condicionadas por formato, licencia, accesibilidad y seguridad.
+- Los enlaces y recursos externos se revisarán periódicamente; cualquier cambio de propósito, condiciones o recopilación de datos obliga a una nueva evaluación.
+- Los recursos audiovisuales y documentos descargables deben satisfacer las reglas de accesibilidad aplicables.
+
+### Decisiones todavía pendientes
+
+- Cantidad aproximada y muestra real de cada tipo de recurso.
+- Escala y vocabulario controlado para niveles de dificultad.
+- Catálogo de habilidades y relación con el programa oficial.
+- Definición institucional exacta de «año escolar» para esta familia.
+- Procedimiento y autoridad para evaluar servicios que exigen registro.
+- Requisitos legales e institucionales aplicables a datos de personas menores de edad.
+- Servicios externos permitidos y servicios expresamente excluidos.
+- Frecuencia de revisión de enlaces, condiciones de uso y privacidad.
+- Formatos y tamaños máximos de archivos.
+
+## CNT-007: Webinars y talleres
+
+### Definición confirmada
+
+- Todos los videos se alojarán en YouTube.
+- Cada webinar o taller podrá incluir materiales descargables asociados.
+- Los contenidos se clasificarán por ciclo, año escolar, una o varias áreas matemáticas y tipo de actividad.
+- Se registrarán la fecha, las personas expositoras y la institución organizadora.
+- El portal publicará tanto próximos eventos como grabaciones de actividades realizadas.
+- El equipo de Matemáticas del Departamento de Primero y Segundo Ciclos aprobará y mantendrá estos contenidos.
+
+### Aclaración obligatoria de accesibilidad
+
+La solicitud inicial indicó que subtítulos y transcripción no serían obligatorios. Sin embargo, WCAG 2.2 nivel AA, confirmado como requisito del proyecto, exige subtítulos para contenido de video pregrabado con audio sincronizado. Por tanto:
+
+- Los videos pregrabados con audio deberán contar con subtítulos sincronizados y revisados antes de considerarse conformes.
+- Los subtítulos generados automáticamente por YouTube deberán revisarse y corregirse; su sola existencia no demuestra conformidad.
+- La transcripción textual completa no será obligatoria de manera universal cuando los subtítulos y las demás alternativas satisfagan los criterios aplicables.
+- Se proporcionará transcripción cuando sea necesaria para ofrecer una alternativa equivalente, cuando la información no quede cubierta adecuadamente o cuando GESPRO la establezca como requisito editorial.
+- La necesidad de descripción de audio u otra alternativa para información visual relevante se evaluará en cada grabación.
+
+### Metadatos requeridos
+
+- Título.
+- Resumen y objetivos.
+- Estado: próximo, realizado con grabación, realizado sin grabación, cancelado o archivado.
+- Tipo de actividad: webinar o taller, ampliable mediante vocabulario controlado.
+- Fecha y hora de realización.
+- Zona horaria cuando se anuncie un evento próximo.
+- Ciclo.
+- Año escolar.
+- Una o varias áreas matemáticas.
+- Personas expositoras y su afiliación institucional.
+- Institución organizadora.
+- URL de YouTube y miniatura.
+- Duración de la grabación.
+- Estado de subtítulos, revisión de subtítulos y alternativas accesibles.
+- Materiales asociados, con título, formato, tamaño, licencia y accesibilidad.
+- Fecha de publicación y última revisión.
+- Responsable de aprobación y mantenimiento.
+
+### Reglas editoriales
+
+- Los eventos próximos y las grabaciones deben distinguirse visual y semánticamente.
+- Un evento próximo debe mostrar fecha, hora, zona horaria, modalidad, acceso e instrucciones necesarias.
+- Al concluir un evento, su ficha debe actualizarse para indicar si existe grabación y materiales.
+- Un evento cancelado o reprogramado debe comunicar claramente su estado y nueva fecha cuando corresponda.
+- La reproducción usará la galería y el modal accesible definidos en SPEC-003 y SPEC-005, con enlace alternativo directo a YouTube.
+- El reproductor se cargará únicamente cuando la persona solicite reproducir el video.
+- Los materiales asociados estarán sujetos a las reglas de accesibilidad, licencia, formato, tamaño, visualización y descarga.
+- La ficha debe identificar claramente personas expositoras, institución organizadora y procedencia del material.
+- Los enlaces de YouTube y materiales se revisarán periódicamente.
+
+### Decisiones todavía pendientes
+
+- Cantidad aproximada de eventos y grabaciones existentes.
+- Muestra real de una grabación, un evento próximo y sus materiales.
+- Formatos y tamaños permitidos para materiales asociados.
+- Canal o canales oficiales de YouTube autorizados.
+- Proceso para revisar y corregir subtítulos.
+- Responsable de producir transcripciones o descripciones de audio cuando sean necesarias.
+- Política de eventos cancelados, reprogramados o realizados sin grabación.
+- Periodo de conservación de eventos pasados.
+- Integración de inscripción o acceso para próximos eventos, si existiera.
 
 ## Método para las siguientes familias
 

@@ -26,6 +26,7 @@ La institución debe ratificar escala, tolerancia y autoridad para aceptar riesg
 | RISK-008 | Diferencias entre XAMPP y el servidor institucional | 4 | 4 | 16 | Inventario de versiones, preproducción y matriz de compatibilidad | Por definir | Abierto |
 | RISK-009 | Respaldo no restaurable o reversión fallida | 3 | 5 | 15 | Pruebas periódicas de restauración y simulación de reversión | Por definir | Abierto |
 | RISK-010 | Falta de responsables después de la entrega | 4 | 4 | 16 | Modelo operativo, capacitación, calendario y acuerdos de soporte | Por definir | Abierto |
+| RISK-011 | Exposición de datos o registro inadecuado de estudiantes menores de edad en servicios externos | 3 | 5 | Evaluación previa, advertencias, minimización, consentimiento aplicable, revisión periódica y alternativa sin cuenta | Por definir | Abierto |
 
 ## Plantilla
 
